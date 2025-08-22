@@ -1,0 +1,20 @@
+from dotenv import load_dotenv
+load_dotenv()  # This should be at the top of your file
+# AI Finance Assistant Environment Configuration
+# Copy this file to .env and fill in your actual values
+
+# Flask Configuration
+SECRET_KEY=a3bbc2b587a89a166fe2cb040217ed43
+DATABASE_URL=sqlite:///finance.db
+
+# Google Gemini AI Configuration (Optional)
+# Get your free API key from: https://makersuite.google.com/app/apikey
+GEMINI_API_KEY=AIzaSyA7lSvC-48ak-FX9KGfpwM1PCugxiPa08w
+
+# Database Configuration (Optional - SQLite is used by default)
+# DATABASE_URL=postgresql://username:password@localhost/dbname
+# DATABASE_URL=mysql://username:password@localhost/dbname
+
+# Flask Environment
+FLASK_ENV=development
+FLASK_DEBUG=True

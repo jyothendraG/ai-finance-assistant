@@ -1,0 +1,160 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "date": "2024-01-15",
+      "amount": 45.67,
+      "category": "Food & Dining",
+      "description": "Grocery shopping at Walmart",
+      "type": "expense"
+    },
+    {
+      "id": 2,
+      "date": "2024-01-16",
+      "amount": 25.00,
+      "category": "Transportation",
+      "description": "Gas station",
+      "type": "expense"
+    },
+    {
+      "id": 3,
+      "date": "2024-01-17",
+      "amount": 120.00,
+      "category": "Entertainment",
+      "description": "Movie tickets and dinner",
+      "type": "expense"
+    },
+    {
+      "id": 4,
+      "date": "2024-01-18",
+      "amount": 85.50,
+      "category": "Shopping",
+      "description": "Clothing purchase",
+      "type": "expense"
+    },
+    {
+      "id": 5,
+      "date": "2024-01-19",
+      "amount": 3500.00,
+      "category": "Income",
+      "description": "Monthly salary",
+      "type": "income"
+    },
+    {
+      "id": 6,
+      "date": "2024-01-20",
+      "amount": 15.99,
+      "category": "Food & Dining",
+      "description": "Lunch at restaurant",
+      "type": "expense"
+    },
+    {
+      "id": 7,
+      "date": "2024-01-21",
+      "amount": 200.00,
+      "category": "Healthcare",
+      "description": "Doctor visit",
+      "type": "expense"
+    },
+    {
+      "id": 8,
+      "date": "2024-01-22",
+      "amount": 89.99,
+      "category": "Shopping",
+      "description": "Electronics purchase",
+      "type": "expense"
+    },
+    {
+      "id": 9,
+      "date": "2024-01-23",
+      "amount": 12.50,
+      "category": "Food & Dining",
+      "description": "Coffee and snacks",
+      "type": "expense"
+    },
+    {
+      "id": 10,
+      "date": "2024-01-24",
+      "amount": 75.00,
+      "category": "Transportation",
+      "description": "Uber rides",
+      "type": "expense"
+    }
+  ],
+  "budget": {
+    "food": 500,
+    "transportation": 300,
+    "entertainment": 200,
+    "shopping": 400,
+    "healthcare": 150,
+    "utilities": 250
+  },
+  "goals": [
+    {
+      "id": 1,
+      "name": "Emergency Fund",
+      "target_amount": 10000,
+      "current_amount": 3500,
+      "deadline": "2024-12-31",
+      "category": "savings"
+    },
+    {
+      "id": 2,
+      "name": "Vacation Fund",
+      "target_amount": 3000,
+      "current_amount": 1200,
+      "deadline": "2024-06-30",
+      "category": "savings"
+    },
+    {
+      "id": 3,
+      "name": "New Car Down Payment",
+      "target_amount": 8000,
+      "current_amount": 2500,
+      "deadline": "2025-03-31",
+      "category": "purchase"
+    }
+  ],
+  "debts": [
+    {
+      "id": 1,
+      "name": "Credit Card",
+      "amount": 2500,
+      "interest_rate": 18.99,
+      "minimum_payment": 50,
+      "due_date": "2024-02-15"
+    },
+    {
+      "id": 2,
+      "name": "Student Loan",
+      "amount": 15000,
+      "interest_rate": 5.5,
+      "minimum_payment": 200,
+      "due_date": "2024-02-01"
+    }
+  ],
+  "savings": [
+    {
+      "id": 1,
+      "name": "Main Savings Account",
+      "amount": 3500,
+      "interest_rate": 2.5,
+      "type": "savings_account"
+    },
+    {
+      "id": 2,
+      "name": "Emergency Fund",
+      "amount": 2000,
+      "interest_rate": 3.0,
+      "type": "emergency_fund"
+    },
+    {
+      "id": 3,
+      "name": "Investment Account",
+      "amount": 5000,
+      "interest_rate": 0,
+      "type": "investment_account"
+    }
+  ],
+  "investments": []
+}
